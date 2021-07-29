@@ -1,17 +1,22 @@
-# 버진 갤럭틱
+# 버진 갤럭틱 (Virgin Galactic)
 
 - 버진 그룹 소속의 민간 우주 기업
 - 준궤도구간의 무중력 체험 관광 사업
 
 ## 비슷한 관심사의 기업
-- 아마존 블루 오리진
-- 테슬라 Space X
+- 버진그룹 버진 갤럭틱 (리처드 브랜슨) - 상장
+- 아마존 블루 오리진 (제프 베이조스) - 비상장
+- 테슬라 Space X (일론 머스크) -비상장
 
 ## 우주 관광
 2021년 7월 11일 
 https://youtu.be/tmOaHVKn03M
+http://breakingnews.ws/forget-spacex-elon-musk-splashes-out-250000-for-a-seat-on-a-virgin-galactic-flight-rather-than-flying-with-his-own-space-firm.html
 
-## 우주 여행 방식
+(2021년 7월 20일 블루오리진 우주여행)
+
+## 방식
+![Suborbital flight](https://images.theconversation.com/files/340646/original/file-20200609-21201-995hwi.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=1000&fit=clip)
 
 지상의 발사대에서 쏘아 올리는 것이 아니라 모선에 장착하고서 최대한 높은 고도에 올라간 뒤 상공에서 쏘아올림
 
@@ -26,12 +31,26 @@ SpaceShip Two
   - 모든 버진 그룹의 우주 기종은 이름에 아라비아 숫자를 쓰지 않고 스펠링 그대로 씀
 
 모선 (Virgin MotherShip)
-  - 노스롭 그루먼 의 자회사인 스케일드 컴포지츠 제작
+  - 노스롭 그루먼 의 자회사인 스케일드 컴포지츠(Scaled Composites) 제작
+  - 미국의 대표적인 방위산업체
+  - 전투기, 폭격기 등 항공기를 개발하며 미국 최대의 군함 제작사
 
 우주선 (Virgin SpaceShip)
   - 버진 그룹의 자회사인 더 스페이스십 컴퍼니 제작
   - VSS 유니티
 
-## 상품화 가능성
+SpaceShip One History
+  - Ansari X Prize 2004
+    - 1996년 Ansari X Prize 발표, 2004년 말까지 2주 만에 지구 표면 위 100Km 이상의 우주선을 두번 비행하는 최초의 완전 민간팀에게 1천만달러 상금
+    - 조종사와 2명의 승객 무게 포함
+  - Burt Rutan
+  - Air-launching
+    - 가장 높은 고도에 도달한 순간, 모선에서 우주선이 분리, 공중에서 자체적인 로켓 추진으로 우주 공간에 다다름
+  - Feathering System
+    - 가장 높은 고도에 도달하기 직전에 우주선의 2개의 테일이 65도 위로 힌지
+    - 하강하는 동안 항공기의 항력을 크게 증가시켜 대기 중으로 안전하게 떨어지게 도와줌
+
+
+
 
 
