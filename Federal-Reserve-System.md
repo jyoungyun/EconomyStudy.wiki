@@ -50,6 +50,9 @@ JP 모건 등 사립은행 지분율 100%
 | ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Alan_Greenspan_color_photo_portrait.jpg/364px-Alan_Greenspan_color_photo_portrait.jpg) | 앨런 그린스펀 | | 1987년 8월 11일 | 2006년 1월 31일 | 로널드 레이건 | 조지 H.W. 부시, 빌 클린턴, 조시 W. 부시 대통령에 의해 연임, 무려 20년간 재임. 의장 역임하는 기간동안 발생한 Black Monday 주식시장 붕괴와 dot-com bubble 붕괴 에 대한 그의 대처로 크게 칭송 받음. | [![](https://github.com/jyoungyun/EconomyStudy/blob/main/images/alan_greenspan_snp500_index.png?raw=true)](https://github.com/jyoungyun/EconomyStudy/blob/main/images/alan_greenspan_snp500_index.png?raw=true) |
 | ![](https://upload.wikimedia.org/wikipedia/commons/7/73/Paulvolcker.jpg) | 폴 볼커 | 민주당 | 1979년 8월 6일 | 1987년 8월 11일 | 지미 카터 | 1970년대와 1980년대 내내 미국을 괴롭혔더 고물가 인플레이션을 잡은 것으로 높이 평가받음. | [![](https://github.com/jyoungyun/EconomyStudy/blob/main/images/paul_volcker_snp500_index.png?raw=true)](https://github.com/jyoungyun/EconomyStudy/blob/main/images/paul_volcker_snp500_index.png?raw=true) |
 
+* 위 기간 전체 그래프
+[![](https://github.com/jyoungyun/EconomyStudy/blob/main/images/from_1979_to_now_name_snp500_index.png?raw=true)](https://github.com/jyoungyun/EconomyStudy/blob/main/images/from_1979_to_now_name_snp500_index.png?raw=true)
+
 
 ## Issue
 
